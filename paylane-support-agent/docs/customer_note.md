@@ -2,7 +2,7 @@
 
 **Subject:** Paylane Support Agent — Ready for Review + 4 Quick Pre-Launch Questions
 
-Hi [Name],
+Hi Team (or Head of Support),
 
 We’ve finished setting up and testing the first version of Paylane’s support agent ahead of next week’s launch. Below is a plain-English summary of what it handles automatically, what it hands off to your team, and a few quick things we’d love your sign-off on before we turn it on for customers.
 
@@ -29,5 +29,5 @@ We’ve finished setting up and testing the first version of Paylane’s support
 Let me know if you’d like to adjust any of these guardrails—happy to hop on a 15-minute call to walk through the test transcripts together.
 
 Best,
-##### [Maybe My Name in Future]
-###### Forward Deployed Engineer, Fini
+Jayanth
+AI Solutions Engineer, Fini
