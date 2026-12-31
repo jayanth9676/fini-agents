@@ -78,3 +78,4 @@ venv.bak/
 # Environment files (uncomment .env before making repo public)
 # .env
 !.env.example
+.env
